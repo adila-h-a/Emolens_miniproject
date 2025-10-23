@@ -1,0 +1,137 @@
+{
+  "emotions": {
+    "angry": {
+      "base": "You're feeling angry — safe ways to release and reset can help.",
+      "suggestions": {
+        "beach": "A brisk walk by the water can help dissipate tension and calm your mind.",
+        "mountain": "A vigorous hike in nature can release stress and restore perspective.",
+        "music": "Try energetic music while doing physical activity to release built-up energy.",
+        "movies": "Watch an action or comedy movie to safely channel your emotions.",
+        "meditation": "Powerful breathing exercises and grounding meditation can calm intense feelings.",
+        "reading": "Read a calming book or try journaling to process what happened.",
+        "friends": "Talk with a trusted friend to vent and gain perspective in a safe space.",
+        "cooking": "Try chopping and cooking mindfully to release energy constructively.",
+        "gardening": "Physical gardening tasks can be a productive outlet for your energy.",
+        "pets": "Spend time with a pet to shift focus and soften intense feelings.",
+        "art": "Channel the feeling into expressive art — painting or sketching helps release.",
+        "sleep": "If fatigued, rest and revisit the issue later with fresh eyes and calm mind."
+      }
+    },
+    "sad": {
+      "base": "You seem a bit down — it's okay to take small steps to feel better.",
+      "suggestions": {
+        "beach": "A gentle walk along the beach or listening to ocean sounds can soothe you.",
+        "mountain": "A quiet walk in green spaces may help lift your spirits gradually.",
+        "music": "Listening to a comforting playlist might gently lift your mood.",
+        "movies": "A light, heartwarming film could provide comfort and mood lift.",
+        "meditation": "Short guided meditations for self-compassion and care may help.",
+        "reading": "Choose a comforting book or short uplifting stories for solace.",
+        "friends": "Reach out to one trusted friend for a warm, supportive chat.",
+        "cooking": "Cooking something simple and nourishing may comfort and ground you.",
+        "gardening": "Tending a plant can feel grounding and bring hopeful moments.",
+        "pets": "Cuddling with a pet often brings warmth and emotional ease.",
+        "art": "Gentle creative expression can be a comforting emotional outlet.",
+        "sleep": "If overwhelmed, prioritize rest or a short nap for emotional recovery."
+      }
+    },
+    "fear": {
+      "base": "You may be feeling afraid. Prioritize safety and comforting routines.",
+      "suggestions": {
+        "beach": "Safe, calm nature scenes (beach) may feel grounding and peaceful.",
+        "mountain": "A quiet walk in familiar nature settings can provide stability.",
+        "music": "Soothing music or nature sounds can reduce anxiety levels.",
+        "movies": "Watch a gentle, predictable film that doesn't trigger anxiety.",
+        "meditation": "Short, guided grounding meditations can lower fear and anxiety.",
+        "reading": "Read comforting material or short mindful stories for distraction.",
+        "friends": "Reach out to someone you trust for reassurance and support.",
+        "cooking": "Simple cooking tasks with predictable steps help regain control.",
+        "gardening": "Tending plants is grounding and provides low-pressure focus.",
+        "pets": "Being with a pet or trusted companion helps reduce fear.",
+        "art": "Soothing creative activities can distract and provide comfort.",
+        "sleep": "If safe, rest can lower stress hormones and aid emotional recovery."
+      }
+    },
+    "happy": {
+      "base": "You look happy — great! Keep the positive momentum going.",
+      "suggestions": {
+        "beach": "Enjoy some sunshine at the beach or look at calming ocean photos.",
+        "mountain": "Plan a short hike or view mountain images to savor the energy.",
+        "music": "Play a favorite upbeat playlist or share a song with someone.",
+        "movies": "Watch a feel-good movie to keep the positive vibes flowing.",
+        "meditation": "Short mindfulness can extend today's good mood and awareness.",
+        "reading": "Continue with light, enjoyable reading that matches your mood.",
+        "friends": "Share the joyful moment with friends or family to multiply happiness.",
+        "cooking": "Try cooking something fun and celebratory to match your mood.",
+        "gardening": "Tend to plants for a peaceful, satisfying activity.",
+        "pets": "Spend quality time with a pet to share and amplify the joy.",
+        "art": "Create or view inspiring art to keep the creative flow going.",
+        "sleep": "If tired after excitement, a short rest can help maintain energy."
+      }
+    },
+    "surprise": {
+      "base": "You look surprised — take a moment to process before reacting.",
+      "suggestions": {
+        "beach": "Step outside to breathe and take in a stable, calming environment.",
+        "mountain": "A short walk in nature helps orient and ground your emotions.",
+        "music": "Play something calming or familiar to stabilize your feelings.",
+        "movies": "A relaxing film can help normalize your state after surprise.",
+        "meditation": "Short mindful check-ins help you respond rather than react.",
+        "reading": "Read something familiar and comforting to feel grounded.",
+        "friends": "Share the surprising moment with someone close for perspective.",
+        "cooking": "Focus on a simple recipe to regain routine and stability.",
+        "gardening": "Tend to plants and breathe deeply for mental steadiness.",
+        "pets": "Spending time with pets can be instantly soothing and stabilizing.",
+        "art": "Sketch or doodle to process the new information creatively.",
+        "sleep": "If feeling overwhelmed, rest before making important decisions."
+      }
+    },
+    "neutral": {
+      "base": "You seem neutral — a good time to maintain balance and awareness.",
+      "suggestions": {
+        "beach": "A short walk by water can be refreshing and centering.",
+        "mountain": "Plan a small outing to the mountains or park for gentle engagement.",
+        "music": "Listen to something you enjoy to set a positive tone for the day.",
+        "movies": "Watch something you find relaxing or mildly entertaining.",
+        "meditation": "A short mindfulness practice maintains emotional balance.",
+        "reading": "Spend time with a book you like for gentle mental stimulation.",
+        "friends": "Plan a casual catch-up with someone for light connection.",
+        "cooking": "Cook something enjoyable and mindful for satisfaction.",
+        "gardening": "A small gardening task can add purpose and calm satisfaction.",
+        "pets": "Play with a pet to boost small positive sensations and connection.",
+        "art": "Practice a creative hobby for gentle engagement and expression.",
+        "sleep": "Maintain a restful routine to preserve your balanced state."
+      }
+    },
+    "disgust": {
+      "base": "You feel disgusted — consider gentle distraction and resetting routines.",
+      "suggestions": {
+        "beach": "Fresh air and a walk by water can refresh your senses and mood.",
+        "mountain": "A change of scene or nature walk can help reset your perspective.",
+        "music": "Calming music or neutral ambient sounds can gently distract you.",
+        "movies": "Watch neutral or light-hearted content to shift your focus.",
+        "meditation": "Breathing exercises and grounding meditations can help reset.",
+        "reading": "Read something light or engaging to reset your thoughts.",
+        "friends": "Discuss feelings with someone to reframe the experience positively.",
+        "cooking": "Cooking a familiar comforting meal can change sensory inputs.",
+        "gardening": "Work with soil/greenery to ground and refresh your senses.",
+        "pets": "Spending time with animals can lift mood and provide comfort.",
+        "art": "Create simple art to redirect attention constructively.",
+        "sleep": "Rest and return to the situation later when you feel calmer."
+      }
+    }
+  },
+  "preference_descriptions": {
+    "beach": "Beach and water activities",
+    "mountain": "Mountain and nature outings",
+    "music": "Music listening and creation",
+    "movies": "Watching films and videos",
+    "meditation": "Meditation and mindfulness",
+    "reading": "Reading books and articles",
+    "friends": "Socializing with friends",
+    "cooking": "Cooking and food preparation",
+    "gardening": "Gardening and plant care",
+    "pets": "Spending time with pets",
+    "art": "Art and creative expression",
+    "sleep": "Rest and sleep activities"
+  }
+}
